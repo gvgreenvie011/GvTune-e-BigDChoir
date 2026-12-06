@@ -16,7 +16,7 @@ jobs:
       - name: Configure
         run: cmake -B build -A x64
       - name: Build
-        run: cmake --build build --config Release --target ${{ matrix.target }} --parallel
+        run: cmake --build build --config Release --target ${{ matrix.target }}_VST3 --parallel
       - name: Upload plugin
         uses: actions/upload-artifact@v4
         with:
